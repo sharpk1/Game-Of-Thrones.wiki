@@ -6,11 +6,12 @@ Below are screenshots:
 
 Base Screen:
 
-![Home Page](https://imgur.com/a/WPuiA0W)
+![Home Page](https://i.imgur.com/aTwvbgA.png)
 
 Selection Screen:
 
-![Selection Screen](https://i.imgur.com/R97czAL.png)
+![Selection Screen](https://i.imgur.com/agM1106.png)
 
 Selected Alliance: 
 
+![Selected Alliance](https://i.imgur.com/R97czAL.png)
