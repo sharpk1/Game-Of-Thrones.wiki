@@ -14,4 +14,4 @@ Selection Screen:
 
 Selected Alliance: 
 
-![Selected Alliance](https://imgur.com/a/W6NqzlJ)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/W6NqzlJ"><a href="//imgur.com/W6NqzlJ"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
