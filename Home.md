@@ -10,8 +10,7 @@ Base Screen:
 
 Selection Screen:
 
-![Selection Screen](https://imgur.com/a/9P7jr62)
+![Selection Screen](https://i.imgur.com/R97czAL.png)
 
 Selected Alliance: 
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/W6NqzlJ"><a href="//imgur.com/W6NqzlJ"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
